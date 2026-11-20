@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Not part of the repo:
+# PyCharm settings
+.idea/
+# separate download (MuJoCo Menagerie + its own venv), not used here
+humanoid-challenge-1.0/
+# documents
+*.pdf
+# original screen recordings (trimmed, silent versions are in videos/)
+*.mov
+.DS_Store

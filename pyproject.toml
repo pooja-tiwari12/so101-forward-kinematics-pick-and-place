@@ -1,0 +1,18 @@
+[project]
+name = "so101-forward-kinematics"
+version = "0.1.0"
+description = "SO-101 arm: forward kinematics and pick and place (MuJoCo + real arm)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco>=3.14.0",
+    "numpy>=2.0,<2.3",
+    "so101-control>=0.1.1",
+]
+
+[project.scripts]
+so101-forward-kinematics = "so101_fk_pick_and_place:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
